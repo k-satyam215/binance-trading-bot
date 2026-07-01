@@ -1,0 +1,14 @@
+2026-07-01 04:29:31 | INFO     | trading_bot | Initialized MOCK Futures Testnet client (--dry-run mode, no network calls)
+2026-07-01 04:29:31 | INFO     | trading_bot | Order request summary -> symbol=BTCUSDT side=BUY type=MARKET qty=0.01 price=None stop_price=None
+2026-07-01 04:29:31 | INFO     | trading_bot | Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': 0.01, 'type': 'MARKET'}
+2026-07-01 04:29:31 | INFO     | trading_bot | Order response received: {'orderId': 1000001, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'side': 'BUY', 'type': 'MARKET', 'origQty': '0.01', 'executedQty': '0.01', 'avgPrice': '0', 'price': '0'}
+2026-07-01 04:29:31 | INFO     | trading_bot | Initialized MOCK Futures Testnet client (--dry-run mode, no network calls)
+2026-07-01 04:29:31 | INFO     | trading_bot | Order request summary -> symbol=BTCUSDT side=SELL type=LIMIT qty=0.01 price=60000.0 stop_price=None
+2026-07-01 04:29:31 | INFO     | trading_bot | Sending order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'quantity': 0.01, 'type': 'LIMIT', 'price': 60000.0, 'timeInForce': 'GTC'}
+2026-07-01 04:29:31 | INFO     | trading_bot | Order response received: {'orderId': 1000001, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'SELL', 'type': 'LIMIT', 'origQty': '0.01', 'executedQty': '0', 'avgPrice': '0', 'price': 60000.0}
+2026-07-01 04:29:31 | INFO     | trading_bot | Initialized MOCK Futures Testnet client (--dry-run mode, no network calls)
+2026-07-01 04:29:31 | INFO     | trading_bot | Order request summary -> symbol=BTCUSDT side=BUY type=STOP_LIMIT qty=0.01 price=61000.0 stop_price=60900.0
+2026-07-01 04:29:31 | INFO     | trading_bot | Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': 0.01, 'type': 'STOP', 'price': 61000.0, 'stopPrice': 60900.0, 'timeInForce': 'GTC'}
+2026-07-01 04:29:31 | INFO     | trading_bot | Order response received: {'orderId': 1000001, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'BUY', 'type': 'STOP', 'origQty': '0.01', 'executedQty': '0', 'avgPrice': '0', 'price': 61000.0}
+2026-07-01 04:29:31 | ERROR    | trading_bot | Input validation failed: Invalid symbol 'BTC'. Expected format like 'BTCUSDT' (letters/numbers, 5-20 chars).
+2026-07-01 04:29:35 | ERROR    | trading_bot | Order placement failed: Missing API credentials. Set BINANCE_API_KEY and BINANCE_API_SECRET (see .env.example).
